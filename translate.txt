@@ -15,7 +15,8 @@
 // @connect        api.deepseek.com
 // @connect        generativelanguage.googleapis.com
 // @connect        openrouter.ai
-// @updateURL      https://blhx.danmu9.com/blhxfy/extension.user.js
+// @updateURL      https://moshuangyanqin.github.io/BLHXFY-steam/extension.user.js
+// @downloadURL    https://moshuangyanqin.github.io/BLHXFY-steam/extension.user.js
 // @supportURL     https://github.com/biuuu/BLHXFY/issues
 // ==/UserScript==
 
